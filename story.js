@@ -21,14 +21,14 @@ let timers = [];
 let opening = false;
 let opener;
 
-for (let index = 0; index < 38; index += 1) {
+for (let index = 0; index < 500; index += 1) {
   const flake = document.createElement('span');
   flake.className = 'flake';
-  flake.textContent = index % 8 === 0 ? '\u2744' : '\u2022';
+  flake.textContent = index % 4 === 0 ? '\u2744' : '\u2022';
   flake.style.setProperty('--left', `${Math.random() * 100}%`);
   flake.style.setProperty('--rest', `${Math.random() * 100}%`);
-  flake.style.setProperty('--size', `${5 + Math.random() * 9}px`);
-  flake.style.setProperty('--alpha', `${.27 + Math.random() * .58}`);
+  flake.style.setProperty('--size', `${5 + Math.random() * 6}px`);
+  flake.style.setProperty('--alpha', `${.27 + Math.random() * .88}`);
   flake.style.setProperty('--time', `${6 + Math.random() * 9}s`);
   flake.style.setProperty('--delay', `${-Math.random() * 15}s`);
   flake.style.setProperty('--drift', `${Math.random() * 120 - 60}px`);

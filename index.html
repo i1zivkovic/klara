@@ -11,9 +11,7 @@
 <body>
   <main class="card" data-stage="0">
     <header>
-      <p class="eyebrow"><span aria-hidden="true">&#10023;</span> BOŽIĆNA ČESTITKA <span aria-hidden="true">&#10023;</span></p>
       <h1>Malo božićne <em>čarolije</em></h1>
-      <p class="dedication">Samo za tebe, slatkice!</p>
     </header>
 
     <div class="scene">
@@ -51,6 +49,15 @@
             <path d="M21.5 0v46M0 22h43" stroke="#873933" stroke-width="4"/>
             <path d="M-4 47h51" stroke="#f4f3df" stroke-width="5" stroke-linecap="round"/>
           </g>
+          <g id="hill-house">
+            <ellipse cy="0" rx="29" ry="3" fill="#294936" opacity=".3"/>
+            <path d="M-22-21 0-39l22 18V0h-44z" fill="currentColor"/>
+            <path d="M12-40h6v15h-6zM-27-19 0-43l27 24z" fill="#343a32"/>
+            <path d="m-26-22 23-22q3-3 6 0l23 22q-5 3-10-1L0-39l-17 16q-5 4-9 1z" fill="#d2dccb"/>
+            <path d="M-5 0v-12h10V0z" fill="#493a32"/>
+            <path d="M-17-16h8v8h-8zM9-16h8v8H9z" fill="#f3cb83"/>
+            <path d="M-13-16v8m26-8v8" stroke="#916340" stroke-width="1"/>
+          </g>
           <path id="spark" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9z"/>
         </defs>
         <path fill="url(#sky)" d="M0 0h900v440H0z"/>
@@ -69,6 +76,17 @@
           </g>
         </g>
         <path d="M0 250Q150 112 311 225Q425 124 551 219Q721 112 900 243V440H0z" fill="#587762"/>
+        <g class="hill-village">
+          <use href="#hill-house" transform="translate(134 217) scale(.66 .79)" color="#79544d"/>
+          <use href="#hill-house" transform="translate(173 205) scale(.54 .58)" color="#506070"/>
+          <use href="#hill-house" transform="translate(342 222) scale(.64 .66)" color="#786346"/>
+          <use href="#hill-house" transform="translate(389 204) scale(.8 .92)" color="#844e48"/>
+          <use href="#hill-house" transform="translate(433 195) scale(.57 .66)" color="#4d6070"/>
+          <use href="#hill-house" transform="translate(478 218) scale(.83 .69)" color="#7c604b"/>
+          <use href="#hill-house" transform="translate(766 218) scale(.64 .77)" color="#7c544b"/>
+          <use href="#hill-house" transform="translate(817 230) scale(.81 .68)" color="#536676"/>
+          <use href="#hill-house" transform="translate(860 238) scale(.59 .73)" color="#79624a"/>
+        </g>
         <path d="M0 267Q127 184 269 260Q496 172 693 260Q822 197 900 244V440H0z" fill="#7e9a80"/>
         <g color="#345b43">
           <use href="#fir" transform="translate(50 302) scale(.8)"/>
@@ -91,12 +109,12 @@
           <path d="M242 123q-23 45-49 59q29 8 57-10l26 7q-20-20-34-56zm-59 106q28 10 54-3q23-12 57-4l-10-12q-23-7-51 5q-29 12-45 8zm-23 66q50 11 80-5q37-18 90-7l-12-10q-47-11-83 8q-30 14-67 7z" fill="#c6e2e4" opacity=".85"/>
           <g class="lights">
             <path d="M208 188q44 12 68 11m-89 46q52 13 113-7m-135 70q76 20 154-8" fill="none" stroke="#f8d995" stroke-width="2"/>
-            <g fill="#ffe49d">
+            <g class="bulbs bulbs-gold" fill="#fff1b7">
               <circle cx="213" cy="190" r="4"/><circle cx="264" cy="199" r="4"/>
               <circle cx="194" cy="246" r="4"/><circle cx="253" cy="249" r="4"/><circle cx="288" cy="242" r="4"/>
               <circle cx="173" cy="310" r="4"/><circle cx="233" cy="317" r="4"/><circle cx="311" cy="303" r="4"/>
             </g>
-            <g fill="#e66260" stroke="#ffc18b" stroke-width="1">
+            <g class="bulbs bulbs-red" fill="#ff8073" stroke="#ffc18b" stroke-width="1">
               <circle cx="237" cy="196" r="5"/><circle cx="221" cy="250" r="5"/>
               <circle cx="201" cy="315" r="5"/><circle cx="275" cy="313" r="5"/>
             </g>
@@ -146,16 +164,16 @@
             <circle cx="405" cy="343" r="2.7"/><circle cx="405" cy="355" r="2.7"/>
           </g>
         </g>
-        <g transform="translate(140 411)">
+        <g transform="translate(140 430)">
           <g class="peugeot">
-            <title>Peugeot 207 (2010.)</title>
+            <title>Peugeot 207 s troja vrata (2010.)</title>
             <ellipse cx="94" cy="-1" rx="91" ry="8" fill="#54725a" opacity=".34"/>
             <path d="M5-20q-3-8 1-18l7-16q8-11 25-15 19-4 47-3 21 1 38 13l19 14q20 3 35 13 8 7 8 19 0 10-12 13l-48 2-86-8L13-9Z" fill="url(#car-paint)" stroke="#36596a" stroke-width="2"/>
-            <path d="M18-49q5-10 21-14l8-1-3 21zm31 7 3-23q10-1 18 2 12 4 22 22z" fill="#314c52" stroke="#5b899c" stroke-width="1.5"/>
+            <path d="M20-52q7-8 19-11l-2 17q-11-2-17-6zm22 9 2-21q17-3 26 1 12 4 22 22z" fill="#314c52" stroke="#5b899c" stroke-width="1.5"/>
             <path d="M77-68q24-2 42 11l19 14q-22 5-42 0-8-16-19-25z" fill="#4a6971" stroke="#5b899c" stroke-width="1.5"/>
-            <path d="M87-66q17 0 30 10l9 8-24-1zM23-50q5-8 21-12l-2 6-14 9z" fill="#c6e7ef" opacity=".58"/>
+            <path d="M87-66q17 0 30 10l9 8-24-1zM24-52q5-5 12-8l-1 5-7 5z" fill="#c6e7ef" opacity=".58"/>
             <path d="M27-65q19-7 54-6 16 0 29 6" fill="none" stroke="#edf9f7" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="m22-44-4 20m28-18-3 30m45-27-4 31m-50-27 6 1m33 2 7 1m-45 3 51 9" fill="none" stroke="#517b93" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M42-43Q41-25 39-16q0 3 4 4l35 4q5 0 6-5l4-26m-42 3 8 1m-18 7 49 9" fill="none" stroke="#517b93" stroke-width="1.5" stroke-linecap="round"/>
             <path d="M10-48q3-4 9-5l-3 11-8 5z" fill="#d55a51" stroke="#8c3840" stroke-width="1.1"/>
             <path d="M90-44q6-3 10 3l-1 6-11-3z" fill="#bce3f6" stroke="#456e83" stroke-width="1.4"/>
             <path d="M105-40q14 6 38 8l8 6q-26 1-38-6zM170-35q9 3 12 10l-12-2-5-4z" fill="#fff2c3" stroke="#6b8490" stroke-width="1.4"/>
@@ -167,7 +185,7 @@
             <ellipse cx="124" cy="-13" rx="3.3" ry="3" fill="#fff0bc" stroke="#b5d8e6" stroke-width="1.3"/>
             <rect x="150" y="-8" width="21" height="7" rx="1" fill="#fff7df"/>
             <path d="M151-7h2v5h-2z" fill="#679ac8"/>
-            <text x="161" y="-2.5" fill="#28362b" font-family="system-ui, sans-serif" font-size="6" font-weight="700" text-anchor="middle">207</text>
+            <text x="161" y="-2.5" fill="#28362b" font-family="system-ui, sans-serif" font-size="6" font-weight="700" text-anchor="middle">PŽ</text>
             <g fill="#283630" stroke="#36596a" stroke-width="2">
               <ellipse cx="26" cy="-13" rx="11" ry="14"/><ellipse cx="103" cy="-9" rx="13" ry="17"/>
             </g>
@@ -191,7 +209,7 @@
             <text x="-1.5" y="-30.5" fill="#552f20" font-family="system-ui, sans-serif" font-size="15" font-weight="800" text-anchor="middle">Rio</text>
             <path d="M-31 0q8-4 17 0m26 0q10-4 17 0" fill="none" stroke="#f0efdc" stroke-width="4" stroke-linecap="round"/>
           </g>
-          <g class="retriever" transform="translate(685 406)">
+          <g class="retriever" transform="translate(718 410)">
             <title>Rio, štene zlatnog retrivera</title>
             <ellipse cy="-1" rx="39" ry="5" fill="#54725a" opacity=".35"/>
             <path class="retriever-tail" d="M22-24q14 0 20-14 3-5 5-1 0 16-23 23z" fill="#df9c50"/>
@@ -204,10 +222,15 @@
             <circle cx="-35" cy="-37" r="1.6" fill="#413329"/>
             <path d="M-30-26q4 4 9 5" fill="none" stroke="#b7373d" stroke-width="3.5" stroke-linecap="round"/>
             <circle cx="-28" cy="-22" r="2" fill="#ffe3a3"/>
+            <g class="santa-hat">
+              <path d="M-40-43q3-15 13-21 8-5 14 5l3 5q-7-3-10-2l1 12z" fill="#e84d50" stroke="#ffe0bd" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M-38-44q8-4 18-3" fill="none" stroke="#fff5df" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="-10" cy="-54" r="3.6" fill="#fff5df"/>
+            </g>
           </g>
         </g>
       </svg>
-      <button class="door" type="button" aria-label="Otvori vrata kućice" aria-controls="gift" disabled>
+      <button class="door" type="button" aria-label="Otvori vrata" aria-controls="gift" disabled>
         <span class="door-leaf" aria-hidden="true"><span class="wreath"></span><span class="knob"></span></span>
       </button>
       </div>
@@ -218,7 +241,7 @@
       <p class="chapter" id="chapter" aria-live="polite">Dok pahulje plešu u tihoj noći,
 božićna čarolija uskoro će doći.</p>
       <div class="actions">
-        <button class="open-gift" type="button" aria-controls="gift" hidden>Otvori vrata kućice <span aria-hidden="true">&rarr;</span></button>
+        <button class="open-gift" type="button" aria-controls="gift" hidden>Otvori vrata <span aria-hidden="true">&rarr;</span></button>
         <button class="story-control" type="button" hidden>Preskoči do iznenađenja</button>
       </div>
       <noscript><p><a href="bon.png">Otvori božićni poklon</a> (za animaciju je potreban JavaScript).</p></noscript>
@@ -229,7 +252,7 @@ božićna čarolija uskoro će doći.</p>
     <div class="gift-card">
       <form method="dialog"><button class="close" type="submit" aria-label="Zatvori poklon" autofocus>&times;</button></form>
       <p class="eyebrow">S LJUBAVLJU</p>
-      <h2 id="gift-title">Sretan Božić, ljubavi!</h2>
+      <h2 id="gift-title">Sretan Božić, slatkice!</h2>
       <p class="gift-verse">Nek&rsquo; brige odu, nek&rsquo; odmor krene,
 za malo mira &ndash; masaža od mene.</p>
       <img class="coupon" alt="Tvoj božićni poklon-bon za masažu">

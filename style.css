@@ -68,6 +68,9 @@ h1 em { color: var(--gold); font-weight: inherit; }
 [data-stage="1"] :is(.snowman, .cottage) { opacity: 0; transform: translateY(28px) scale(.93); }
 [data-stage="0"] .lights { opacity: .32; }
 [data-stage="1"] .lights { transition-delay: .35s; }
+.bulbs { filter: drop-shadow(0 0 3px var(--bulb-glow)) drop-shadow(0 0 8px var(--bulb-glow)); }
+.bulbs-gold { --bulb-glow: #ffce63; }
+.bulbs-red { --bulb-glow: #ff534d; }
 :is([data-stage="0"], [data-stage="1"], [data-stage="2"]) .windows { opacity: .3; }
 :is([data-stage="0"], [data-stage="1"]) .peugeot { opacity: 0; transform: translateX(-82px); }
 :is([data-stage="0"], [data-stage="1"]) .rio { opacity: 0; transform: translateY(10px); }
