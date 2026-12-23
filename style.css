@@ -3,7 +3,8 @@
   --cream: #fff2dc;
   --gold: #f8d68b;
   --muted: #d3ddc9;
-  background: #102a1e;
+  --night-sky: #07080c;
+  background: var(--night-sky);
   color: var(--cream);
   font-family: system-ui, sans-serif;
 }
@@ -29,7 +30,7 @@ body { margin: 0; }
 }
 
 .card > header, .card > footer { position: relative; }
-.card > header { grid-row: 1; text-shadow: 0 2px 12px #081c12; }
+.card > header { grid-row: 1; text-shadow: 0 2px 12px #000b; }
 .eyebrow { margin: 0; color: var(--gold); font-size: .68rem; font-weight: 700; letter-spacing: .3em; }
 .eyebrow span { margin-inline: .5em; }
 h1, h2 { font-family: Georgia, serif; font-weight: 400; line-height: 1.03; }
@@ -42,7 +43,7 @@ h1 em { color: var(--gold); font-weight: inherit; }
   inset: 0;
   z-index: -1;
   overflow: hidden;
-  background: linear-gradient(#0e2e23 52%, #c4d2c0 52%, #e0e6d4);
+  background: linear-gradient(var(--night-sky) 52%, #c4d2c0 52%, #e0e6d4);
 }
 
 .landscape {
