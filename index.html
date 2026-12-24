@@ -11,7 +11,6 @@
 <body>
   <main class="card" data-stage="0">
     <header>
-      <h1>Malo božićne <em>čarolije</em></h1>
     </header>
 
     <div class="scene">
@@ -58,6 +57,16 @@
             <path d="M-17-16h8v8h-8zM9-16h8v8H9z" fill="#f3cb83"/>
             <path d="M-13-16v8m26-8v8" stroke="#916340" stroke-width="1"/>
           </g>
+          <g id="santa-reindeer">
+            <path d="M13-17q-3-9-2-17m1 14q-7-2-8-8m13 8q5-6 7-14m-5 12q7 0 9-5" fill="none" stroke="#f4d0a2" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="m-15 4-10 11-9 1m23-9-2 12-9 5M7 3l11 8 11-4M2 7l12 11 11 1" fill="none" stroke="#ce9462" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M-22 0q-8 0-12-7 8-2 15 3" fill="#e1ae78"/>
+            <path d="M-24 0q4-8 17-6L4-5l7-12q5-5 10 0l4 4 7 2q2 5-3 7l-10-1-7 10Q0 13-16 9q-8-2-8-9z" fill="#ce9462"/>
+            <path d="M11-14q-8-2-8-9 8 1 11 5m1 11q-2 7-8 12l-4-1q6-7 8-13z" fill="#f3ca96"/>
+            <path d="m13-8 5 3" stroke="#ae3838" stroke-width="3"/>
+            <circle cx="21" cy="-13" r="1.5" fill="#372421"/>
+            <circle cx="32" cy="-9" r="2.6" fill="currentColor"/>
+          </g>
           <path id="spark" d="M0-9Q1-1 9 0Q1 1 0 9Q-1 1-9 0Q-1-1 0-9z"/>
         </defs>
         <path fill="url(#sky)" d="M0 0h900v440H0z"/>
@@ -73,6 +82,35 @@
             <circle cx="305" cy="112" r="2"/><circle cx="438" cy="77" r="2"/>
             <circle cx="565" cy="47" r="2"/><circle cx="766" cy="122" r="2"/>
             <circle cx="858" cy="98" r="2"/>
+          </g>
+        </g>
+        <g class="santa-route">
+          <g class="santa-flight">
+            <title>Djed Božićnjak u saonicama s tri soba</title>
+            <g fill="#f4d58c" opacity=".8">
+              <use href="#spark" transform="translate(282 109) scale(.54)"/>
+              <use href="#spark" transform="translate(304 124) scale(.31)"/>
+              <use href="#spark" transform="translate(275 132) scale(.25)"/>
+            </g>
+            <path d="M372 111q24 6 62-4t66-14 66-15" fill="none" stroke="#f5d490" stroke-width="2" stroke-linecap="round"/>
+            <g transform="translate(350 124)">
+              <path d="M-30-13q-13-4-10-15 2-10 13-10l10 3q7 6 7 19z" fill="#be9558" stroke="#f4ce82" stroke-width="1.5"/>
+              <path d="m-23-37 5-5 4 3-3 5" fill="#f0c77b"/>
+              <path d="M-13-12q-3-15 4-22 8-6 19 0l6 18z" fill="#bd373e"/>
+              <path d="M5-29q9 1 15 9l8-3" fill="none" stroke="#e65e53" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="29" cy="-23" r="3" fill="#fff2dc"/>
+              <circle cx="2" cy="-39" r="9" fill="#e9ac82"/>
+              <path d="M-7-41q-2-10 4-14 7-4 14 7l-3 7z" fill="#e4544b"/>
+              <path d="M-7-43q7-4 16-2" stroke="#fff2dc" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="-6" cy="-53" r="3" fill="#fff2dc"/>
+              <path d="M-6-40q5 6 16 3 2 8-8 10-10-3-8-13z" fill="#fff2dc"/>
+              <path d="M-24 4l-3 9m47-10-2 9m-57-1q1 7 12 7l56-3q11 0 13-9" fill="none" stroke="#f5cd7c" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M-38-22q5 12 25 12h26q10-2 10-10 7-3 13 1-3 19-16 24l-46 2q-14-2-15-16z" fill="#bf3e42" stroke="#e7ae69" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M-29-2q18 5 46-1" fill="none" stroke="#f2bc73" stroke-width="2" stroke-linecap="round"/>
+            </g>
+            <use href="#santa-reindeer" transform="translate(421 105) rotate(-8)" color="#573d33"/>
+            <use href="#santa-reindeer" transform="translate(487 91) rotate(3)" color="#573d33"/>
+            <use href="#santa-reindeer" transform="translate(553 78) rotate(-7)" color="#fd6354"/>
           </g>
         </g>
         <path d="M0 250Q150 112 311 225Q425 124 551 219Q721 112 900 243V440H0z" fill="#587762"/>
@@ -242,7 +280,7 @@
 božićna čarolija uskoro će doći.</p>
       <div class="actions">
         <button class="open-gift" type="button" aria-controls="gift" hidden>Otvori vrata <span aria-hidden="true">&rarr;</span></button>
-        <button class="story-control" type="button" hidden>Preskoči do iznenađenja</button>
+        <button class="story-control" type="button" hidden>Dalje</button>
       </div>
       <noscript><p><a href="bon.png">Otvori božićni poklon</a> (za animaciju je potreban JavaScript).</p></noscript>
     </footer>
@@ -251,7 +289,6 @@ božićna čarolija uskoro će doći.</p>
   <dialog id="gift" aria-labelledby="gift-title">
     <div class="gift-card">
       <form method="dialog"><button class="close" type="submit" aria-label="Zatvori poklon" autofocus>&times;</button></form>
-      <p class="eyebrow">S LJUBAVLJU</p>
       <h2 id="gift-title">Sretan Božić, slatkice!</h2>
       <p class="gift-verse">Nek&rsquo; brige odu, nek&rsquo; odmor krene,
 za malo mira &ndash; masaža od mene.</p>

@@ -13,11 +13,14 @@ const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const chapters = [
   chapter.textContent.trim(),
   'Na boru se pale lampice male,\nkao da su zvijezde s neba pale.',
-  'Snjegović maše kraj bora u snijegu,\na kućica svijetli na malenom brijegu.',
-  'Otvori vrata, poklon te čeka,\nnek\u2019 ova noć bude topla i meka.'
+  'Snjegović maše s bijelog brijega,\nu selu se pale svjetla sred snijega.',
+  'Plavi Peugeot kroz pahulje stiže,\nsvakim je zavojem poklon sve bliže.',
+  'Rio nas čeka, u kapici stoji,\nrepom nam maše i pahulje broji.',
+  'Iz dimnjaka dim se prema nebu vije,\na kroz prozor toplo svjetlo grije.',
+  'Otvori vrata, tu je poklončić,\ntebi i tvojima sretan Božić!'
 ];
-const skipLabel = storyControl.textContent;
-let timers = [];
+const nextLabel = storyControl.textContent;
+let currentChapter = 0;
 let opening = false;
 let opener;
 
@@ -36,6 +39,7 @@ for (let index = 0; index < 500; index += 1) {
 }
 
 function showChapter(stage) {
+  currentChapter = stage;
   card.dataset.stage = stage;
   chapter.textContent = chapters[stage];
   chapter.classList.remove('turn');
@@ -46,27 +50,7 @@ function showChapter(stage) {
   const ready = stage === chapters.length - 1;
   door.disabled = !ready;
   openGift.hidden = !ready;
-  storyControl.textContent = ready ? 'Pogledaj priču ponovno' : skipLabel;
-  storyControl.hidden = ready && reducedMotion.matches;
-}
-
-function finishStory() {
-  timers.forEach(timer => clearTimeout(timer));
-  timers = [];
-  showChapter(chapters.length - 1);
-}
-
-function startStory() {
-  if (reducedMotion.matches) {
-    finishStory();
-    return;
-  }
-  showChapter(0);
-  timers = [
-    setTimeout(() => showChapter(1), 3500),
-    setTimeout(() => showChapter(2), 7000),
-    setTimeout(finishStory, 10500)
-  ];
+  storyControl.textContent = ready ? 'Pogledaj priču ponovno' : nextLabel;
 }
 
 function revealGift(event) {
@@ -98,16 +82,8 @@ gift.addEventListener('close', () => {
 door.addEventListener('click', revealGift);
 openGift.addEventListener('click', revealGift);
 storyControl.addEventListener('click', () => {
-  if (door.disabled) {
-    finishStory();
-    openGift.focus();
-  } else {
-    startStory();
-  }
-});
-reducedMotion.addEventListener('change', event => {
-  if (event.matches && door.disabled) finishStory();
-  else if (!door.disabled) storyControl.hidden = event.matches;
+  showChapter((currentChapter + 1) % chapters.length);
 });
 
-startStory();
+showChapter(0);
+storyControl.hidden = false;
